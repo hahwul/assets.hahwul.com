@@ -1,17 +1,100 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200087-BUR 1798160107 3199927336</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+www
+*
+mail
+webmail
+cpanel
+webdisk
+autodiscover
+sni
+cpcontacts
+cpcalendars
+com
+dev
+test
+blog
+staging
+mesh
+m
+shop
+demo
+api
+vpn
+store
+whm
+database
+admin
+storage
+app
+ftp
+smtp
+ftl
+old
+cloud
+es
+magento
+tls
+azurecertificateservice
+bastion
+en
+azure
+pop
+web
+ipv6
+prod
+eu
+us
+beta
+new
+ap
+1
+gcp
+support
+us3
+cloudapp
+org
+www.test
+kafka
+core
+us2
+secure
+containers
+stage
+p
+direct
+www.dev
+cdn
+br
+eu2
+wp
+crm
+admin-eu
+admin-us
+us-east-1
+net
+portal
+office
+admin-us2
+co
+www.blog
+cache
+mobile
+worker
+redis
+forum
+media
+multidomain-prober
+multisan
+stg
+de
+fr
+in
+hanacloud
+jp
+*.1
+sandbox
+my
+au
+wordpress
+uk
+redirect
+us-west-2
